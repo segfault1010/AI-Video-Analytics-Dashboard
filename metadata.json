@@ -1,0 +1,8 @@
+{
+  "name": "CV Analysis Studio",
+  "description": "Python Codebase Explorer and Real-Time Dashboard UI mapped to a local YOLO/DeepFace backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
