@@ -291,8 +291,6 @@ Dharmendra
 
 IIITDM Kancheepuram
 
-Aspiring Software Engineer
-
 ---
 
 ## ⭐ Support
