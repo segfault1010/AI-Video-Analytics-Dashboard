@@ -289,8 +289,6 @@ screenshots/
 
 Dharmendra
 
-IIITDM Kancheepuram
-
 ---
 
 ## ⭐ Support
