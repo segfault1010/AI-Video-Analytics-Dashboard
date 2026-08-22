@@ -285,11 +285,7 @@ screenshots/
 
 ---
 
-## 👨‍💻 Author
 
-Dharmendra
-
----
 
 ## ⭐ Support
 
